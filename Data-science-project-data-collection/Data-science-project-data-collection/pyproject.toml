@@ -1,0 +1,26 @@
+[project]
+name = "cs414-project"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "abdallah elhdad", email = "abdallahselhdad@gmail.com" }
+]
+requires-python = ">=3.6"
+dependencies = [
+    "datasets>=2.4.0",
+    "ipykernel>=5.5.6",
+    "jupyterlab>=2.3.2",
+    "matplotlib>=3.3.4",
+    "numpy>=1.19.5",
+    "pandas>=0.25.3",
+    "requests>=2.27.1",
+    "seaborn>=0.11.2",
+]
+
+[project.scripts]
+cs414-project = "cs414_project:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
