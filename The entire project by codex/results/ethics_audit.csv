@@ -1,0 +1,6 @@
+check,value,decision_or_risk
+Salary PPP disclosure,28.83%,Observed-pay analysis excludes nondisclosing rows; selection bias is likely.
+Missing country_code,396 rows,Cannot join these rows to country PPP values.
+Missing seniority,"3,267 rows",Seniority imputation falls back to country then global medians.
+Outlier flags retained,3 rows,Large values may be valid roles; not deleted automatically.
+Posting date,Not present,Latest World Bank reference values may not align with posting dates.

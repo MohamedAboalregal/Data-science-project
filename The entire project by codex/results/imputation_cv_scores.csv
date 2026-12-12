@@ -1,0 +1,5 @@
+method,five_fold_rmse_log10,validation_rows
+Global median,0.3003413546419048,2327
+Country + seniority median,0.2469095017141874,2327
+KNN,0.25584222926911726,2327
+Deletion baseline (no imputed values),,0

@@ -1,0 +1,3 @@
+population,rows,salary_observed,salary_missing
+Rows with usable country PPP and FX references,7656,2327,5329
+Rows outside PPP conversion coverage,416,0,416
