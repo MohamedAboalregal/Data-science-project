@@ -1,0 +1,21 @@
+job_id,title,country,iso3_code,salary_currency,salary_period,salary_min,salary_max,salary_ppp_before_floor
+ca11ffe9-a046-476c-ae4a-855da9806453,Jr. Security Automation Engineer Skillbridge Intern,United States,USA,USD,year,0.01,0.01,0.01
+d2f5cb2d-fb99-46a8-9694-d66400b516bf,Senior Software Engineer - Open Data Platform (ODP),India,IND,INR,year,1.0,1.0,0.049779405547446434
+f57625b4-c512-446e-84bd-b2d3fe9f5dc3,Technical Lead -Backend (Gold),India,IND,INR,year,6.0,10.0,0.3982352443795715
+33c71ebc-7358-4bd8-adea-a7c572e7dede,Senior Software Engineer - Java & Angular,India,IND,INR,year,20.0,25.0,1.1200366248175446
+fdbf6b32-97e5-49a7-9296-d7f38f265b1a,Senior Software Engineer - Backend/Fullstack [India],India,IND,INR,year,50.0,100.0,3.7334554160584825
+4ed46e72-ea8e-4845-a762-e5b5eed2dbb8,Vietnamese Speech Data Validator (Taiwan/US),United States,USA,USD,year,0.07,10.5,5.285
+1fb46a28-b1bd-4b8d-949e-0957cc304578,QA,United States,USA,USD,year,10.0,100.0,55.0
+d71792af-63bd-49d9-a52a-d3500847b332,Software Engineer - Defense Tooling,South Korea,KOR,KRW,year,70000.0,100000.0,104.12465007349472
+72971322-0ac8-468b-b8f1-2612d78b7769,Technical Interviewer - Pay-per-Interview,Argentina,ARG,USD,year,60.0,60.0,131.2381692546592
+78d95b85-5747-4875-8345-4cb835108789,Senior Salesforce Developer,United Kingdom,GBR,GBP,year,80.0,118.0,146.20465994125232
+4abf1284-34f7-43eb-bfcb-c7350f54b901,Senior Technical Program Manager,United States,USA,USD,year,170.0,220.0,195.0
+39d5a7c8-abe6-4467-898d-a3240acf6639,Senior Product Manager,United States,USA,USD,year,170.0,220.0,195.0
+8dd2d9b6-d07a-4318-8178-99b3aa855191,Founding Design Engineer,United States,USA,USD,year,170.0,230.0,200.0
+52e02ca3-62fd-44ca-8e28-932bf63989d8,Head of Security,United States,USA,USD,year,250.0,275.0,262.5
+6130620004,Software Engineer - Synthetic Monitoring | Sweden | Remote,Sweden,SWE,SEK,month,610.0,610.0,856.2912784744632
+6117340004,Staff AI Engineer - 2nd Horizon | Sweden | Remote,Sweden,SWE,SEK,month,878.0,878.0,1232.4979385255388
+b23e7981-070c-43dc-a546-5cda922a6f22,"Data Analyst, AdTech/Omnichannel",India,IND,INR,year,25000.0,25000.0,1244.4851386861608
+5781151004,Senior Solutions Engineer | Israel | Remote,Israel,ISR,ILS,month,600.0,600.0,2064.384126835761
+2cdb8a19-e52c-4990-8108-68b46dc44ece,Agentic Product Engineer | Internship | Full-stack | Saily,Poland,POL,PLN,year,5000.0,5000.0,2538.639360384736
+7f34e549-a1cb-4256-bc8b-9ded5327715b,Data Engineer (GTM),Brazil,BRA,BRL,month,1035.0,1035.0,4862.182657145522

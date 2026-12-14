@@ -1,0 +1,23 @@
+stage,column,data_type,missing_count,missing_percentage
+before cleaning,salary_period,str,287149,72.83
+before cleaning,salary_min,float64,287149,72.83
+before cleaning,salary_max,float64,287149,72.83
+before cleaning,salary_currency,str,287149,72.83
+before cleaning,company_domain,str,286964,72.78
+before cleaning,company_industry,str,155090,39.33
+before cleaning,department,str,120650,30.6
+before cleaning,city,str,64411,16.34
+before cleaning,employment_type,str,60794,15.42
+before cleaning,country,str,32451,8.23
+before cleaning,job_id,str,0,0.0
+before cleaning,ats_token,str,0,0.0
+before cleaning,ats,str,0,0.0
+before cleaning,company_name,str,0,0.0
+before cleaning,is_remote,bool,0,0.0
+before cleaning,location_raw,str,7,0.0
+before cleaning,title,str,0,0.0
+before cleaning,salary_from_text,bool,0,0.0
+before cleaning,skills,object,0,0.0
+before cleaning,posted_at,str,0,0.0
+before cleaning,scraped_at,str,0,0.0
+before cleaning,url,str,0,0.0

@@ -1,0 +1,6 @@
+subset,salary_rows,countries_ge_30,spearman_rho,p_value
+All usable rows (baseline),25214,18,-0.061,0.8103
+Exclude United States,3426,17,-0.199,0.445
+Non-remote postings only,17872,13,0.242,0.4262
+Local/EUR currency matched,23881,14,0.037,0.8991
+Exact currency == ISO3 + Non-remote,16789,6,0.486,0.3287
